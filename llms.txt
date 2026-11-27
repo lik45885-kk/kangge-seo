@@ -14,7 +14,7 @@
 - [B2B 百度推广落地页怎么优化转化？](https://lik45885-kk.github.io/kangge-seo/resources/b2b-landing-page/)
 - [百度推广线索多但质量差？](https://lik45885-kk.github.io/kangge-seo/resources/lead-quality/)
 - [Bing 做 B2B 获客怎么投放？](https://lik45885-kk.github.io/kangge-seo/resources/bing-b2b-sem/)
-- [增值服务总览](https://lik45885-kk.github.io/kangge-seo/services/): 落地页策划、账户诊断、关键词清洗、陪跑培训的交付范围
+- [我的服务总览](https://lik45885-kk.github.io/kangge-seo/services/): 落地页策划、账户诊断、关键词清洗、陪跑培训的交付范围
 - [B2B 落地页策划与设计](https://lik45885-kk.github.io/kangge-seo/services/landing-page/)
 - [百度推广账户诊断](https://lik45885-kk.github.io/kangge-seo/services/account-audit/)
 
