@@ -554,3 +554,57 @@ html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition
 .home-index-note{font-size:14px;color:#6b7f8c}
 .home-index-note a{color:#20394a;text-decoration:underline}
 @media(max-width:640px){.home-index-section{padding:44px 0}.home-index-links{grid-template-columns:1fr}}
+
+/* --- nav-res: 资源中心 二级导航（SEM 方法笔记 / 增值服务） --- */
+.nav-res{position:relative;flex:none}
+.nav-res summary{list-style:none}
+.nav-res summary::-webkit-details-marker{display:none}
+.site-nav .nav-res-toggle{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;color:#20394a;font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:15px;line-height:1.25;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.nav-res-toggle svg{width:11px;height:8px;transition:transform .2s}
+.nav-res[open] .nav-res-toggle svg{transform:rotate(180deg)}
+.nav-res-toggle:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#20394a;transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.nav-res.is-current .nav-res-toggle:after,.nav-res[open] .nav-res-toggle:after{transform:scaleX(1)}
+.nav-res-menu{position:absolute;top:calc(100% + 20px);left:-20px;width:312px;background:#fff;border:1px solid #e0e7eb;box-shadow:0 14px 36px #122c3f0e;padding:10px;z-index:90}
+.site-nav .nav-res-menu a{display:block;padding:17px 16px;font-family:inherit;letter-spacing:0;color:#20394a;white-space:normal;transition:background .2s}
+.site-nav .nav-res-menu a:after{display:none}
+.site-nav .nav-res-menu a:hover,.site-nav .nav-res-menu a[aria-current="page"]{background:#f3f7f8;color:#20394a}
+.nav-res-menu strong{display:block;font-size:15px;font-weight:600;line-height:1.5}
+.nav-res-menu a>span{display:block;font-size:12px;line-height:1.7;color:#7b8c97;margin-top:5px;font-weight:400}
+.site-nav .nav-res{position:relative;z-index:2}
+.site-nav .nav-res-toggle{touch-action:manipulation;-webkit-tap-highlight-color:rgba(52,91,113,.08);user-select:none}
+.site-nav .nav-res:not([open]) .nav-res-menu{display:none}
+.site-nav .nav-res[open] .nav-res-menu{display:block}
+.nav-res-menu a:focus-visible{background:#edf4f7}
+@media (max-width:860px){
+  .site-nav .nav-res-toggle{font-size:13px;letter-spacing:0}
+  .nav-res-menu{top:calc(100% + 15px);left:-16px;width:286px}
+  .site-nav .nav-res{z-index:201}
+}
+@media (max-width:560px){
+  .site-nav .nav-res-toggle{font-size:12px;gap:5px}
+  .nav-res-toggle svg{width:9px}
+  .nav-res-menu{width:264px;left:-12px}
+  .site-nav .nav-res-menu a{padding:15px 16px;min-height:64px}
+}
+
+/* --- 增值服务页 --- */
+.svc-band{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#dfe7ea;border:1px solid #dfe7ea;margin:2.2rem 0}
+.svc-band>div{background:#fffaf2;padding:22px 24px}
+.svc-band h3{margin:0 0 10px;font-size:1rem;letter-spacing:.04em;color:#20394a}
+.svc-band ul{margin:0;padding-left:1.1em}
+.svc-band li{margin:.42em 0;line-height:1.75}
+.svc-band .is-dim{background:#f6f2ea}
+.svc-steps{margin:2rem 0;border-top:1px solid #dfe7ea}
+.svc-steps ol{list-style:none;margin:0;padding:0}
+.svc-steps li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #dfe7ea}
+.svc-steps li span{font-family:"Songti SC","STSong",serif;font-size:.9rem;color:#8b9aa3;letter-spacing:.08em}
+.svc-steps li b{display:block;font-weight:600;color:#20394a;margin-bottom:4px}
+.svc-steps li p{margin:0;color:#54646e;line-height:1.8}
+.svc-cta{margin:2.6rem 0 0;padding:30px 28px;background:#20394a;color:#fffaf2}
+.svc-cta h3{margin:0 0 12px;color:#fffaf2;font-size:1.15rem;letter-spacing:.04em}
+.svc-cta p{margin:0 0 18px;color:#dcdfd6;line-height:1.85}
+.svc-cta a{display:inline-block;margin-right:18px;color:#fffaf2;border-bottom:1px solid #fffaf2;padding-bottom:3px;font-size:.94rem}
+.svc-inline{margin:2.2rem 0 0;padding:16px 20px;background:#f3f6f7;border-left:3px solid #6f8f9c}
+.svc-inline p{margin:0;font-size:.94rem;color:#3f5460;line-height:1.8}
+.svc-hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:820px){.svc-band,.svc-hub-grid{grid-template-columns:1fr}.svc-steps li{grid-template-columns:48px 1fr}}
