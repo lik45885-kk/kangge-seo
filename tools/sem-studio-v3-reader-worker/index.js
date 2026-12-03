@@ -182,13 +182,20 @@ function sameSite(hostA, hostB) {
   return hostA === hostB || hostA.endsWith("." + hostB) || hostB.endsWith("." + hostA);
 }
 
+function urlKey(raw) {
+  const url = new URL(raw);
+  url.hash = "";
+  if (url.pathname.length > 1) url.pathname = url.pathname.replace(/\/+$/, "");
+  return url.href;
+}
+
 function rankLinks(links, rootHost, seen) {
   const signals = /(about|company|product|solution|service|industry|case|customer|technology|business|产品|解决方案|服务|行业|案例|客户|技术|公司|关于|业务)/i;
   return links
     .filter(link => {
       try {
         const u = safeUrl(link.url);
-        return sameSite(u.hostname, rootHost) && !seen.has(u.href) && !/\.(?:png|jpe?g|gif|svg|webp|pdf|zip|docx?|xlsx?|pptx?|mp4|css|js)(?:$|\?)/i.test(u.pathname);
+        return sameSite(u.hostname, rootHost) && !seen.has(urlKey(u.href)) && !/\.(?:png|jpe?g|gif|svg|webp|pdf|zip|docx?|xlsx?|pptx?|mp4|css|js)(?:$|\?)/i.test(u.pathname);
       } catch {
         return false;
       }
@@ -202,21 +209,25 @@ async function crawl(raw, limit) {
   const first = safeUrl(raw);
   const pages = [];
   const errors = [];
-  const seen = new Set([first.href]);
+  const seen = new Set([urlKey(first.href)]);
   const queue = [{ url: first.href }];
   while (queue.length && pages.length < limit) {
     const item = queue.shift();
     try {
       const page = await fetchPublicPage(item.url);
+      const key = urlKey(page.url);
+      if (seen.has(key) && item.url !== first.href) continue;
+      seen.add(key);
       if (!page.text.trim()) {
         errors.push({ url: page.url, error: "网页正文为空，可能由 JavaScript 动态生成" });
         continue;
       }
       pages.push({ title: page.title, url: page.url, text: page.text });
-      const final = new URL(page.url);
       for (const link of rankLinks(page.links, first.hostname, seen)) {
         if (queue.length + pages.length >= limit) break;
-        seen.add(link.url);
+        const linkKey = urlKey(link.url);
+        if (seen.has(linkKey)) continue;
+        seen.add(linkKey);
         queue.push(link);
       }
     } catch (error) {
