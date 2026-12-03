@@ -209,25 +209,27 @@ async function crawl(raw, limit) {
   const first = safeUrl(raw);
   const pages = [];
   const errors = [];
-  const seen = new Set([urlKey(first.href)]);
+  const seen = new Set();
+  const discovered = new Set([urlKey(first.href)]);
   const queue = [{ url: first.href }];
   while (queue.length && pages.length < limit) {
     const item = queue.shift();
     try {
       const page = await fetchPublicPage(item.url);
       const key = urlKey(page.url);
-      if (seen.has(key) && item.url !== first.href) continue;
+      if (seen.has(key)) continue;
       seen.add(key);
+      discovered.add(key);
       if (!page.text.trim()) {
         errors.push({ url: page.url, error: "网页正文为空，可能由 JavaScript 动态生成" });
         continue;
       }
       pages.push({ title: page.title, url: page.url, text: page.text });
-      for (const link of rankLinks(page.links, first.hostname, seen)) {
+      for (const link of rankLinks(page.links, first.hostname, discovered)) {
         if (queue.length + pages.length >= limit) break;
         const linkKey = urlKey(link.url);
-        if (seen.has(linkKey)) continue;
-        seen.add(linkKey);
+        if (discovered.has(linkKey)) continue;
+        discovered.add(linkKey);
         queue.push(link);
       }
     } catch (error) {
