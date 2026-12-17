@@ -1,4 +1,4 @@
-# 李康的 SEM 实践站
+# 康妮营销的 SEM 实践站
 
 > B2B 搜索营销与百度推广账户优化的公开笔记，记录可验证的实操方法，不编造客户数据。
 
@@ -19,4 +19,4 @@
 - [百度推广账户诊断](https://lik45885-kk.github.io/kangge-seo/services/account-audit/)
 
 ## 作者
-李康，事橙营销广告运营部，SEM 运营，杭州。联系方式：likang@shichengup.com
+康妮营销（杭州），B2B 搜索营销与百度推广方法笔记。联系方式：775381540@qq.com

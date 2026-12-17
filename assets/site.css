@@ -15,6 +15,11 @@ h1,h2,h3,h4,p{margin:0}h1,h2,h3{line-height:1.17}svg{display:block}img{max-width
 .brand-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#133780,#3162ee 53%,#63d2c9);color:white;font-weight:800;font-size:22px;line-height:1;letter-spacing:-.12em;padding-right:4px;box-shadow:0 6px 20px #3465dc24}
 .brand-name{font-size:19px;font-weight:750;letter-spacing:-.045em;line-height:1.2}
 .brand-note{display:block;font-size:9px;font-weight:500;color:#8393a5;letter-spacing:.06em;margin-top:4px}
+.brand-lockup{gap:10px;text-decoration:none;color:#20394a}
+.brand-lockup .mascot-k{width:34px;height:34px}
+.brand-lockup-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-lockup .brand-name{font-size:17px;color:#20394a}
+.brand-lockup .brand-note{margin-top:3px}
 .site-nav{display:flex;align-items:center;gap:36px}
 .site-nav a{position:relative;font-size:13px;line-height:1.25;white-space:nowrap;color:#536276;font-weight:600;transition:color .2s}
 .site-nav a:hover,.site-nav a[aria-current="page"]{color:#133cba}
