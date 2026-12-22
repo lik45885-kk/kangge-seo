@@ -145,7 +145,7 @@
 .portfolio-home .folio-note-footer{margin-top:32px;display:flex;justify-content:space-between;align-items:center;color:#8da0a8;font-size:12px}
 /* 05 — about and personal identity */
 .portfolio-home .folio-about{background:#eef3f3}
-.portfolio-home .folio-about-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:9%;align-items:center}
+.portfolio-home .folio-about-grid{display:grid;grid-template-columns:1fr;gap:9%;align-items:center}
 .portfolio-home .folio-about .folio-title{max-width:650px}
 .portfolio-home .folio-about-copy{font-size:15px;line-height:2.15;color:#597180;margin-top:30px;max-width:550px}
 .portfolio-home .folio-about-links{display:flex;flex-wrap:wrap;align-items:center;gap:22px 34px;margin-top:42px}
