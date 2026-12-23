@@ -5,7 +5,7 @@
 <link>https://lik45885-kk.github.io/kangge-seo/</link>
 <description>百度推广、B2B 搜索营销与获客的实操方法与复盘记录。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:37:44 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:10:00 +0800</lastBuildDate>
 <atom:link href="https://lik45885-kk.github.io/kangge-seo/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>旧SEM账户重构怎么降低波动？先保留可复盘基线</title>
@@ -64,10 +64,10 @@
 <pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
 </item>
 <item>
-<title>Bing做B2B获客怎么投放？</title>
+<title>Bing 广告怎么做 B2B 获客？</title>
 <link>https://lik45885-kk.github.io/kangge-seo/resources/bing-b2b-sem/</link>
 <guid isPermaLink="true">https://lik45885-kk.github.io/kangge-seo/resources/bing-b2b-sem/</guid>
-<description>Bing与百度在B2B获客上的分工、从百度迁移关键词到Bing的检查项，以及Bing站长工具提交Sitemap后的核对方法。</description>
+<description>Bing 广告如何测试 B2B 获客？从百度推广筛选高意向词，检查地域、语言、匹配方式、预算与转化追踪，再用有效企业线索成本评估渠道。</description>
 <pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
 </item>
 <item>
@@ -131,13 +131,6 @@
 <link>https://lik45885-kk.github.io/kangge-seo/resources/high-cpc/</link>
 <guid isPermaLink="true">https://lik45885-kk.github.io/kangge-seo/resources/high-cpc/</guid>
 <description>CPC 过高或突然上涨，按设备结构、竞争格局与出价动作三层顺序排查。</description>
-<pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
-</item>
-<item>
-<title>抓取不等于收录：新站索引卡住的七个断点</title>
-<link>https://lik45885-kk.github.io/kangge-seo/resources/indexing-blockers-crawl-vs-index/</link>
-<guid isPermaLink="true">https://lik45885-kk.github.io/kangge-seo/resources/indexing-blockers-crawl-vs-index/</guid>
-<description>抓取成功不代表能被搜到。从提交到进入索引共有七个断点，每一步都可能让前面的努力作废，用后台真实数据定位卡住的那一环。</description>
 <pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
 </item>
 <item>
@@ -208,13 +201,6 @@
 <link>https://lik45885-kk.github.io/kangge-seo/resources/sem-new-account-first-week/</link>
 <guid isPermaLink="true">https://lik45885-kk.github.io/kangge-seo/resources/sem-new-account-first-week/</guid>
 <description>新账户上线后最容易犯的错，是立刻盯转化成本，却忘了广告是否正常展示、页面能否提交、实际搜索词是否符合业务。</description>
-<pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
-</item>
-<item>
-<title>SEM 搜索词报告能不能反过来指导 SEO 文章选题？</title>
-<link>https://lik45885-kk.github.io/kangge-seo/resources/sem-seo-search-intent-collaboration/</link>
-<guid isPermaLink="true">https://lik45885-kk.github.io/kangge-seo/resources/sem-seo-search-intent-collaboration/</guid>
-<description>如何利用百度推广搜索词报告指导 SEO 内容选题？从用户意图、知识词与采购词分流，到独特价值和发布后复盘，建立 SEM 与 SEO 的反馈闭环。</description>
 <pubDate>Fri, 20 Nov 2026 12:50:00 +0800</pubDate>
 </item>
 <item>

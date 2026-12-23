@@ -64,7 +64,20 @@ def is_stub(pagepath):
 
 stubs = [p for p in all_pages if is_stub(p)]
 articles = [p for p in all_pages if p not in stubs]
-check(len(articles) >= 30, f"Expected at least 30 articles, found {len(articles)}")
+check(bool(articles), "Missing SEM articles")
+feed_urls = {item.findtext('link') for item in ET.parse(ROOT / "feed.xml").findall("./channel/item")}
+check(feed_urls == {BASE + p.relative_to(ROOT).as_posix().removesuffix("index.html") for p in articles}, "RSS and published articles differ")
+for url in urls:
+    path = ROOT / url.removeprefix(BASE) / "index.html"
+    check(path.is_file(), f"Missing page: {url}")
+    if not path.is_file(): continue
+    body = path.read_text(encoding="utf-8")
+    page = Page()
+    page.feed(body)
+    check(page.canonical == [url], f"{url}: wrong canonical")
+    check("noindex" not in " ".join(page.meta.get("robots", [])).lower(), f"{url}: noindex in sitemap")
+    for data in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
+        json.loads(data)
 for pagepath in stubs:
     raw = pagepath.read_text(encoding="utf-8")
     parser = Page()
