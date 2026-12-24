@@ -27,3 +27,29 @@
 .article-page .article-copy h2{font-size:24px;line-height:1.5}
 .article-page .article-copy .sheet table{font-size:13px}
 }
+
+.proof{margin:48px 0 28px;border-top:2px solid #526f7c;padding:24px 0 8px;color:#233f50;line-height:1.8}
+.article-copy .proof strong{font-size:18px;line-height:1.65;color:#1b4052}
+.article-copy .proof p,.article-copy .proof li,.ref-list li{font-size:15px;line-height:1.95;margin:10px 0}
+.article-copy .ref-list{margin:18px 0 12px;padding:0;list-style:none}
+.ref-list small,.proof small,.contact-note{display:block;font-size:13px;line-height:1.75;color:#486471}
+.contact-note{margin:0 0 12px}
+.proof>div,.origin-links{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;margin-top:20px;color:#245567;font-size:14px}
+.origin-links{margin:20px auto 40px}
+.proof a,.source-inline,.origin-links a,.ref-list a{color:#204e62;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.metric-list dt{font-weight:650;margin:22px 0 8px;color:#244657}
+.metric-list dd{margin:0;line-height:1.9;font-size:16px}
+.article-copy .ledger :is(th,td):first-child{width:16%}
+.article-copy .ledger :is(th,td):nth-child(3){width:36%}
+.kn-breakdown{--one:#214859;--two:#6e96a1;--three:#ce9963;--four:#acb8bf;padding:12px 0 20px}
+.kn-breakdown>div{display:grid;grid-template-columns:3fr 2fr 2fr 1fr;height:16px;gap:3px}
+.kn-breakdown :is(i,li):nth-child(1){--ink:var(--one)}
+.kn-breakdown :is(i,li):nth-child(2){--ink:var(--two)}
+.kn-breakdown :is(i,li):nth-child(3){--ink:var(--three)}
+.kn-breakdown :is(i,li):nth-child(4){--ink:var(--four)}
+.kn-breakdown i,.kn-breakdown li:before{background:var(--ink)}
+.article-copy .kn-breakdown ul{display:flex;gap:10px 22px;flex-wrap:wrap;padding:0;margin:12px 0 0;list-style:none}
+.article-copy .kn-breakdown li{font-size:14px;list-style:none;padding:0;margin:0}
+.kn-breakdown li:before{content:"";display:inline-block;width:9px;height:9px;margin-right:7px}
+@media(max-width:540px){.article-copy .kn-breakdown ul{display:grid;grid-template-columns:1fr 1fr}.article-page .article-copy .ledger :is(td,th){padding:9px 5px}.article-page .article-copy .ledger :is(td,th):first-child{width:15%}}
+

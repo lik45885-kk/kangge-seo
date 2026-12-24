@@ -6,6 +6,7 @@
 面向 B2B 企业的搜索营销从业者，内容覆盖百度推广账户搭建、搜索词分析、关键词分层、CPC 与预算诊断、落地页与表单转化、线索质量判断、Bing 广告投放。
 
 ## 核心页面
+- [工作方法、示例和修订记录](https://lik45885-kk.github.io/kangge-seo/about/method/): 线索复核使用模拟数据，不是客户业绩。
 - [首页](https://lik45885-kk.github.io/kangge-seo/): 站点说明与主题入口
 - [全部方法笔记](https://lik45885-kk.github.io/kangge-seo/resources/): 29 篇主题长文索引
 - [百度推广新账户怎么搭建？B2B 从 0 到 1](https://lik45885-kk.github.io/kangge-seo/resources/account-structure/)
