@@ -1,0 +1,29 @@
+.article-page :is(.article-aside,.article-copy){min-width:0;max-width:100%;width:100%}
+.article-page .article-copy .sheet,.bar-plot{margin:32px 0;overflow:hidden;color:#20394a;background:#f2f6f6;border-top:2px solid #365b6e}
+.sheet figcaption,.bar-plot figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-weight:600;font-size:15px;line-height:1.6;padding:18px}
+.sheet .copy-sheet{border:1px solid #92aeb9;padding:8px 12px;border-radius:3px;font:inherit;font-size:13px;color:#234759;background:white;cursor:pointer;transition:background .2s,color .2s}
+.copy-sheet:hover,.copy-sheet:focus-visible{background:#234759;color:white}
+.article-page .article-copy .sheet .table-wrap{margin:0;overflow:auto}
+.article-page .article-copy .sheet table{min-width:0;width:100%;table-layout:fixed;line-height:1.65;overflow-wrap:anywhere}
+.article-page .article-copy .sheet :is(td,th){text-align:left;padding:14px;background:white;color:#284451;border:1px solid #d7e2e6}
+.article-page .article-copy .sheet th{background:#244657;color:white}
+.article-page .article-copy .sheet tr:nth-child(even) td{background:#f8fafb}
+.bar-plot{padding:0 20px 22px}.bar-plot figcaption{padding:18px 0}
+.bar-plot>div{display:grid;grid-template-columns:5em 1fr 3em;gap:10px;align-items:center;font-size:13px;line-height:2.2}
+.bar-plot b{text-align:right;font-variant-numeric:tabular-nums}
+.bar-plot i{background:#759ca8;height:10px;display:block}.bar-plot>div:last-child i{background:#214959}
+.drill{scroll-margin-top:110px;border-bottom:1px solid #cedde1;padding:0 0 4px}
+.drill summary{cursor:pointer;color:#224457;font-size:18px;line-height:1.65;font-weight:600;padding:20px 0}
+.drill[open] summary{color:#276974}
+.article-copy .next-step{margin:46px 0 0;border-left:3px solid #688c99;display:grid;gap:14px;padding:24px;background:#eff5f6;font-size:16px;line-height:1.6}
+.next-step span,.guides span{color:#536d78;font-size:13px;letter-spacing:.1em}
+.guides{background:#edf4f5}.guides .shell{display:flex;flex-wrap:wrap;align-items:center;gap:18px 42px;padding:28px 0;color:#214658;font-size:15px}
+.guides a:hover,.story-entry a,.article-byline a,.next-step a:hover{text-decoration:underline;text-underline-offset:5px}
+.article-page .article-aside nav a{overflow-wrap:anywhere}
+@media(max-width:760px){
+.article-page .article-copy .sheet :is(td,th){padding:10px 7px;font-size:13px;white-space:normal}
+.sheet figcaption{padding:12px}.guides .shell{display:grid;grid-template-columns:1fr 1fr;gap:15px}.guides span{grid-column:1/-1}
+.article-page .article-aside nav{max-width:100%}
+.article-page .article-copy h2{font-size:24px;line-height:1.5}
+.article-page .article-copy .sheet table{font-size:13px}
+}

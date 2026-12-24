@@ -15,9 +15,15 @@
 - [百度推广线索多但质量差？](https://lik45885-kk.github.io/kangge-seo/resources/lead-quality/)
 - [Bing 做 B2B 获客怎么投放？](https://lik45885-kk.github.io/kangge-seo/resources/bing-b2b-sem/)
 - [B2B 搜索营销实战案例](https://lik45885-kk.github.io/kangge-seo/cases/)
-- [我的服务总览](https://lik45885-kk.github.io/kangge-seo/services/): 落地页策划、账户诊断、关键词清洗、陪跑培训的交付范围
+- [我的服务总览](https://lik45885-kk.github.io/kangge-seo/services/): 个人 SEM 代运营与专项服务的交付范围
 - [B2B 落地页策划与设计](https://lik45885-kk.github.io/kangge-seo/services/landing-page/)
 - [百度推广账户诊断](https://lik45885-kk.github.io/kangge-seo/services/account-audit/)
 
+- [个人 SEM 代运营](https://lik45885-kk.github.io/kangge-seo/services/sem-management/)
+- [百度推广代运营](https://lik45885-kk.github.io/kangge-seo/services/baidu-ads/)
+- [Bing 广告代运营](https://lik45885-kk.github.io/kangge-seo/services/bing-ads/)
+- [基木鱼落地页设计](https://lik45885-kk.github.io/kangge-seo/services/jimuyu/)
+
 ## 作者
 康妮营销，B2B 搜索营销与百度推广方法笔记。联系方式：775381540@qq.com
+

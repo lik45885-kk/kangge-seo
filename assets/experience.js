@@ -27,7 +27,7 @@ for(const root of document.querySelectorAll('[data-switch]')){
 }
 const type=document.getElementById('kn-type');if(!type)return;
 const box=document.getElementById('kn-copy'),status=document.getElementById('kn-status'),mail=document.getElementById('kn-mail'),copy=document.getElementById('kn-btn');
-const templates={'account-audit':box.value,'keyword-cleanup':'你好，我们推广【产品】，希望吸引【客户类型】。目前经常匹配到【搜索词举例】，想梳理加词和否词范围。','landing-page':'你好，我们的广告页面是【页面链接】，主要投放【关键词】。希望客户【询价或预约演示】，目前卡在【具体问题】，想聊聊页面调整。','sem-coaching':'你好，我们的团队负责【业务或渠道】，希望一起解决【具体问题】。参与人数约【人数】，想了解适合的陪跑或培训方式。'};
+const templates={"sem-management": "你好，我想了解个人 SEM 代运营。我们推广【产品】，面向【客户】，目前投放【渠道】，希望有人持续负责【工作范围】。", "baidu-ads": "你好，想咨询百度推广代运营。业务是【产品】，账户目前【新建或已投放】，主要问题是【流量、成本或有效咨询】。", "bing-ads": "你好，我们在【渠道】推广【业务】，希望尝试 Bing 广告，目标市场是【地区和语言】，想验证【新增企业或获客成本】。", "jimuyu": "你好，想做基木鱼落地页。我们的产品是【产品】，主要搜索词是【关键词】，需要【电脑或移动端】，希望访客【目标动作】。",'account-audit':box.value,'keyword-cleanup':'你好，我们推广【产品】，希望吸引【客户类型】。目前经常匹配到【搜索词举例】，想梳理加词和否词范围。','landing-page':'你好，我们的广告页面是【页面链接】，主要投放【关键词】。希望客户【询价或预约演示】，目前卡在【具体问题】，想聊聊页面调整。','sem-coaching':'你好，我们的团队负责【业务或渠道】，希望一起解决【具体问题】。参与人数约【人数】，想了解适合的陪跑或培训方式。'};
 const q=new URLSearchParams(location.search).get('topic');if(Object.hasOwn(templates,q))type.value=q;
 function update(){status.textContent='';templates[type.value]=box.value;mail.href='mailto:775381540@qq.com?subject='+encodeURIComponent('SEM 咨询：'+type.selectedOptions[0].textContent)+'&body='+encodeURIComponent(box.value);copy.disabled=!box.value.trim()}
 function change(){box.value=templates[type.value];update()}
@@ -56,4 +56,26 @@ function show(n){index=(n+photos.length)%photos.length;const a=photos[index];img
 photos.forEach((a,i)=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();show(i);dlg.showModal()}));
 close.onclick=()=>dlg.close();prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);dlg.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()};
 let x;dlg.ontouchstart=e=>{x=e.touches.length===1?e.touches[0].clientX:null};dlg.ontouchend=e=>{if(x==null)return;const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>65)show(index+(dx<0?1:-1));x=null};
+})();
+(()=>{
+function reveal(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const el=document.getElementById(id);
+ if(!el)return;
+ const box=el.closest('details.drill,details.kn-faq');
+ if(box){box.open=true;requestAnimationFrame(()=>box.scrollIntoView({block:'start'}))}
+}
+reveal();addEventListener('hashchange',reveal);
+for(const btn of document.querySelectorAll('.copy-sheet')){
+ const table=btn.closest('figure').querySelector('table');
+ btn.hidden=false;
+ let timer;
+ btn.addEventListener('click',async()=>{
+  const t=[...table.rows].map(row=>[...row.cells].map(cell=>cell.textContent.trim()).join('\t')).join('\n');
+  try{await navigator.clipboard.writeText(t);btn.textContent='已复制，可粘贴到表格'}
+  catch{const r=document.createRange();r.selectNodeContents(table);const a=getSelection();a.removeAllRanges();a.addRange(r);btn.textContent='已选中，请手动复制'}
+  clearTimeout(timer);timer=setTimeout(()=>btn.textContent='复制表格',3000);
+ });
+}
 })();
